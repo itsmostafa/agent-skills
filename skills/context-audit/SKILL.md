@@ -4,9 +4,7 @@ description: >
   Audit a repo's agent-facing prose (AGENTS.md, CLAUDE.md, skills, cursor
   rules, architecture and spec docs), replace what a machine can check with
   lints, types and tests, and prove what remains with a blinded ablation eval.
-  Use when the user wants to prune or slim agent instructions, asks whether
-  their AGENTS.md or skills actually help, wants to cut context bloat, or asks
-  to turn prose rules into lints or tests. Run `/context-audit`.
+disable-model-invocation: true
 ---
 
 # Context Audit
