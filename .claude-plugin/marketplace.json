@@ -17,6 +17,7 @@
       "skills": [
         "./skills/adhd",
         "./skills/bruh",
+        "./skills/context-audit",
         "./skills/create-pr",
         "./skills/evidence-review",
         "./skills/explain",
