@@ -74,8 +74,9 @@ cost more than the mistake it prevents, and log the skip.
 
 3 replicates per condition per task. Each replicate gets a fresh clone, no
 memory, the same model and settings, and no network beyond package registries.
-Before grading, block or strip the git history past the task's base commit so
-the agent can't read the answer.
+Before launching every replicate, reruns included, strip the git history past
+the task's base commit and keep the hidden tests outside the clone, so the
+agent can't read the answer.
 
 ## 5. Leak audit
 
